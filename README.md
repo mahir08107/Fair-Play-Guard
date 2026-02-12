@@ -67,6 +67,7 @@ The application is deployment-ready for platforms like **Vercel** or **Netlify**
 ---
 
 > *"Transparency looks like a revolution to those used to hidden clauses."*
+<<<<<<< HEAD
 
 ## AI LOGIC
 
@@ -152,3 +153,5 @@ This ensures the generated email is not a generic complaint, but a **factual dis
 We specifically chose the **Flash** model for this pipeline because:
 1.  **Long Context Window**: Contracts can be 50+ pages. Flash can ingest the entire document at once without truncation.
 2.  **Speed**: It processes roughly 100 pages of text in under 5 seconds, making the UI feel "snappy" rather than waiting minutes for a GPT-4 class model.
+=======
+>>>>>>> 48a7c4d (l)
