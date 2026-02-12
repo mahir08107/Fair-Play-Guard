@@ -25,7 +25,7 @@ export async function POST(req: NextRequest) {
         const genAI = new GoogleGenerativeAI(apiKey);
         // Use flash-latest for speed/cost effectiveness, or a specific version if needed
         const model = genAI.getGenerativeModel({
-            model: "gemini-flash-latest",
+            model: "gemini-3-flash",
             systemInstruction: "You are an expert consumer advocate and legal negotiator. Your goal is to draft a professional, firm, and persuasive email to a service provider to renegotiate predatory contract terms."
         });
 
